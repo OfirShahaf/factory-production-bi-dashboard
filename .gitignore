@@ -1,0 +1,32 @@
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Power BI temporary/cache files
+*.tmp
+*.temp
+*.bak
+
+# Power BI Auto Recovery files
+AutoRecovery/
+*.autorecovery
+
+# SQL Server local files
+*.mdf
+*.ldf
+*.bak
+
+# Visual Studio / VS Code settings
+.vs/
+.vscode/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+
+# Optional local notes
+notes/
+local/
